@@ -35,31 +35,31 @@ Share plans, chat privately, and make encrypted calls.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DrBlury/protobuf-vsc-extension"><img src="assets/protobuf.jpg" width="100%" alt="Protobuf VSC"></a>
+<a href="https://github.com/DrBlury/protobuf-vsc-extension"><img src="https://raw.githubusercontent.com/DrBlury/protobuf-vsc-extension/main/assets/banner.jpg" width="100%" alt="Protobuf VSC"></a>
 <br><a href="https://github.com/DrBlury/protobuf-vsc-extension"><strong>Protobuf VSC</strong></a><br>
 Jump between definitions, visualize schemas, and catch breaking changes in VS Code.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DrBlury/hatch"><img src="assets/hatch.jpg" width="100%" alt="Hatch"></a>
+<a href="https://github.com/DrBlury/hatch"><img src="https://raw.githubusercontent.com/DrBlury/hatch/main/assets/banner.jpg" width="100%" alt="Hatch"></a>
 <br><a href="https://github.com/DrBlury/hatch"><strong>Hatch</strong></a><br>
 Start an event-driven Go service from an interactive terminal wizard.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DrBlury/apiweaver"><img src="assets/apiweaver.jpg" width="100%" alt="APIWeaver"></a>
+<a href="https://github.com/DrBlury/apiweaver"><img src="https://raw.githubusercontent.com/DrBlury/apiweaver/main/assets/banner.jpg" width="100%" alt="APIWeaver"></a>
 <br><a href="https://github.com/DrBlury/apiweaver"><strong>APIWeaver</strong></a><br>
 Turn an OpenAPI contract into Go handlers and routes.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DrBlury/protoflow"><img src="assets/protoflow.jpg" width="100%" alt="Protoflow"></a>
+<a href="https://github.com/DrBlury/protoflow"><img src="https://raw.githubusercontent.com/DrBlury/protoflow/main/assets/banner.jpg" width="100%" alt="Protoflow"></a>
 <br><a href="https://github.com/DrBlury/protoflow"><strong>Protoflow</strong></a><br>
 Add retries, tracing, and message handling to Go services with Watermill.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DrBlury/dwnshelf"><img src="assets/dwnshelf.jpg" width="100%" alt="Dwnshelf"></a>
+<a href="https://github.com/DrBlury/dwnshelf"><img src="https://raw.githubusercontent.com/DrBlury/dwnshelf/main/docs/brand/banner/dwnshelf-banner.png" width="100%" alt="Dwnshelf"></a>
 <br><a href="https://github.com/DrBlury/dwnshelf"><strong>Dwnshelf</strong></a><br>
 Organize and play your media in a self-hosted library.
 </td>
